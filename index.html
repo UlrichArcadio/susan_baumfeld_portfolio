@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Künstler-Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="#" class="logo">Susan Baumfeld</a>
+        <nav aria-label="Hauptnavigation">
+            <ul class="nav-links">
+                <li><a href="#work">Werke</a></li>
+                <li><a href="#about">Über mich</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section id="work" class="container section">
+        <h1 class="section-title">Ausgewählte Werke</h1>
+        <div class="gallery" id="gallery">
+            <figure class="gallery-item">
+                <img
+                        src="images/artwork-1.webp"
+                        alt="Kunstwerk 1 – Titel und Technik"
+                        loading="lazy"
+                />
+                <figcaption>
+                    <span class="title">Werktitel 01</span>
+                    <span class="meta">Digitale Illustration, 2026</span>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <img
+                        src="images/artwork-2.webp"
+                        alt="Kunstwerk 2 – Titel und Technik"
+                        loading="lazy"
+                />
+                <figcaption>
+                    <span class="title">Werktitel 02</span>
+                    <span class="meta">Öl auf Leinwand, 2026</span>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section id="about" class="container section narrow">
+        <h2 class="section-title">Über mich</h2>
+        <p>
+            Kurze Biografie über deine künstlerische Praxis, Themen und Medien.
+            Halte den Text auf zwei bis drei prägnante Sätze beschränkt, damit die
+            Werke im Mittelpunkt stehen.
+        </p>
+    </section>
+
+    <section id="contact" class="container section narrow">
+        <h2 class="section-title">Kontakt</h2>
+        <p>
+            Für Aufträge, Ausstellungen oder Anfragen:
+            <a href="mailto:hallo@beispiel.at">hallo@beispiel.at</a>
+        </p>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>&copy; 2026 Dein Name</p>
+    </div>
+</footer>
+
+<!-- Lightbox-Ansicht -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Schließen">&times;</button>
+    <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Vorheriges Bild">&#8249;</button>
+    <figure class="lightbox-content">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav next" id="lightbox-next" aria-label="Nächstes Bild">&#8250;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
